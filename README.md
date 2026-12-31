@@ -1,4 +1,4 @@
-# FASM Win32 Hello World: A Commented x86 Assembly Tutorial
+# FASM-Win32-Hello-World: A Commented x86 Assembly Tutorial
 
 A thoroughly commented 32-bit Windows Hello World program written in FASM (Flat Assembler). This educational example demonstrates how to build a Windows console executable in x86 assembly and use the Windows API to print text.
 
@@ -6,7 +6,7 @@ The source code explains the program step by step, including FASM directives, PE
 
 ## Source Code
 
-The complete program is in [FASM_Hello_World.asm](FASM_Hello_World.asm). Extensive comments explain the purpose of each major section, instruction, argument, and API call.
+The complete program is in [FASM-Win32-Hello-World.asm](FASM-Win32-Hello-World.asm). Extensive comments explain the purpose of each major section, instruction, argument, and API call.
 
 ## Requirements
 
@@ -19,10 +19,10 @@ The complete program is in [FASM_Hello_World.asm](FASM_Hello_World.asm). Extensi
 Assemble the source file with FASM:
 
 ```bat
-fasm FASM_Hello_World.asm
+fasm FASM-Win32-Hello-World.asm
 ```
 
-This produces a 32-bit Windows console executable.
+This produces a 32-bit Windows console executable named `FASM-Win32-Hello-World.exe`.
 
 ## Windows API Functions
 
